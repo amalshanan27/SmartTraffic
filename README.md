@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Smart%20Traffic%20Monitoring%20System&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Detect%20%E2%80%A2%20Track%20%E2%80%A2%20Analyse%20%E2%80%A2%20Signal%20%E2%80%A2%20Alert&descAlignY=58&descSize=18" width="100%" alt="Smart Traffic Monitoring System banner"/>
 
-<a href="https://github.com/adhilaashraf/trafficregulation">
+<a href="https://github.com/amalshanan27/SmartTraffic">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Real-time+vehicle+detection+with+YOLOv8;SORT+tracking%3A+one+vehicle%2C+one+count;Weighted+density+using+PCU+values;Adaptive+traffic+signal+timing;Automatic+email+alerts+to+police" alt="Typing animation"/>
 </a>
 
@@ -21,7 +21,7 @@
 
 <br/>
 
-### 🎓 MCA Final Year Project · MES ENGINEERING COLLEGE
+### 🎓 MCA Final Year Project · GOVT ENGINEERING COLLEGE THRISSUR
 
 **Real-time vehicle detection, weighted density analysis, adaptive signal control and automated police alerts, all from a traffic video.**
 
@@ -329,18 +329,7 @@ A Flask **session-based login** gives each user type a separate experience.
 </div>
 
 
-## 🎓 Academic Submission
 
-> Main project submitted in **April 2025** in partial fulfilment of the **Master of Computer Applications** degree, **APJ Abdul Kalam Technological University**.
-
-| | |
-|:--|:--|
-| 👨‍🎓 **Student** | ATHILA ASHRAF (MES24MCA-2008) |
-| 👩‍🏫 **Project guide** | Prof. Hyderali K |
-| 🧑‍💼 **Coordinator & HOD** | Dr. Geevar C.Zacharias |
-| 🏫 **Institution** | Department of Computer Applications, MES ENGINEERING COLLEGE|
-
----
 
 <div align="center">
 
